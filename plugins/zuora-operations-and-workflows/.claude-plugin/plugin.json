@@ -1,0 +1,7 @@
+{
+  "name": "zuora-operations-and-workflows",
+  "version": "0.1.0",
+  "description": "Zuora day-to-day operations and Workflow automation through the Zuora MCP connection: accounts, subscriptions, catalog, billing, payments, memos, reports, RevPro, and designing, building, importing, and running Zuora Workflows.",
+  "author": { "name": "Nicoleta Hegedus" },
+  "keywords": ["zuora", "billing", "workflows", "subscriptions"]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "zuora-operations-and-workflows",
+  "version": "0.2.0",
+  "description": "Zuora day-to-day operations and Workflow automation through the Zuora MCP connection. Single plugin: one router skill, an Operations domain, and a Workflows domain with their reference files.",
+  "author": {
+    "name": "Nicoleta Hegedus"
+  }
+}

@@ -290,7 +290,7 @@ These objects provide access to the workflow instance's connection credentials. 
 
 ## Zuora Data Namespace
 
-All workflow data is accessed through the `Data` namespace. See `references/data-sources.md` for the full object reference.
+All workflow data is accessed through the `Data` namespace. See `references/domains/workflows/data-sources.md` for the full object reference.
 
 | Pattern | Description |
 |---------|-------------|

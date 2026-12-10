@@ -118,7 +118,7 @@ Construct the full workflow import payload. The structure must follow this forma
     "priority": "Medium",
     "delete_ttl": 30
   },
-  "tasks": [ /* see references/task-types.md */ ],
+  "tasks": [ /* see references/domains/workflows/task-types.md */ ],
   "linkages": [ /* see below */ ]
 }
 ```
